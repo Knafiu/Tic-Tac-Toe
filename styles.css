@@ -1,0 +1,88 @@
+body{
+    margin: 0;
+    background-color: cornflowerblue;
+    color: white;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+}
+.head{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    grid-area: head;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    margin: 0;
+    
+}
+label{
+    display: block;
+    font-size: 30px;
+}
+#Player1, #Player2{
+    width: min(320px, 80vw);
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    
+}
+#Player1:focus, #Player2:focus{
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.35);
+  }
+.front{
+    display: grid;
+    grid-template-rows: 1fr 3fr;
+    grid-template-areas: "head"
+                        "name";
+    gap: 50px;
+    background: rgba(255,255,255,0.12);
+    padding: 32px;
+    border-radius: 18px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    max-width: 520px;
+    width: 100%;
+
+}
+
+.name{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    grid-area: name;
+}
+
+.game{
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
+    grid-template-rows: 300px 300px 300px;
+    width: 900px;
+    height: 900px;
+    padding: 50px;
+    
+}
+
+.hidden{
+    display: none;
+}
+
+.start{
+    margin-top: 12px;
+    padding: 12px 18px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+}
+  
+  .start:hover{
+    transform: translateY(-1px);
+}
+.cell{
+    font-size: 300px;
+    background-color: rgb(171, 193, 232);
+}
